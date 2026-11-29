@@ -567,6 +567,13 @@
   .final-cta h2{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.5vw,44px);letter-spacing:-.02em;line-height:1.1;max-width:20ch;margin:0 auto 14px}
   .final-cta p{color:var(--muted);max-width:52ch;margin:0 auto 26px;font-size:16.5px}
   .final-cta .acts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+  #services .grid{grid-template-columns:1fr;gap:26px}
+  @media (min-width:1000px){
+    #services .svc-grid{grid-template-columns:repeat(5,1fr);gap:12px}
+    #services .svc{padding:20px 16px 18px}
+    #services .svc h3{font-size:17px}
+    #services .svc li{font-size:13.5px;padding-left:14px}
+  }
   [hidden]{display:none!important}
 </style>
 </head>
@@ -662,6 +669,7 @@
         <div class="svc"><span class="no">02</span><h3>AI Video Creation</h3><ul><li>AI Commercial Videos</li><li>AI Promotional Videos</li><li>AI Presenter Videos</li><li>Product Advertisement Videos</li></ul></div>
         <div class="svc"><span class="no">03</span><h3>Video Editing</h3><ul><li>Social Media Reels</li><li>Promotional Video Editing</li><li>Short-form Videos</li><li>Business Videos</li></ul></div>
         <div class="svc"><span class="no">04</span><h3>Graphic Design</h3><ul><li>Social Media Posters</li><li>Logo Design</li><li>Product Labels</li><li>Advertising Designs</li></ul></div>
+         <div class="svc"><span class="no">05</span><h3>ON-CAMERA PRESENTATION</h3><ul><li>Educational Presenter Videos</li><li>Product Review Videos</li><li>Business Presentation Videos</li><li>Social Media Presenter Videos</li><li>Promotional Presenter Videos</li><li>Informational Videos</li></ul></div>
       </div>
       <div class="extra-svc">
         <p class="subhead" style="margin:30px 0 12px">Additional services</p>
